@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Onyx Interiors, Johar Town, Lahore</title>
+<meta name="description" content="Browse glass doors, partitions, shower cabins, railings, mirrors, vanities, chandeliers, lights, coffee tables and consoles by category.">
+<meta name="theme-color" content="#0c0806">
+<link rel="icon" href="assets/onyx-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200..500&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="180">
+      <stop offset="0" stop-color="#fff0c9"/><stop offset=".25" stop-color="#e6b65c"/><stop offset=".5" stop-color="#a86a20"/><stop offset=".62" stop-color="#f6d796"/><stop offset="1" stop-color="#c98f38"/>
+    </linearGradient>
+    <symbol id="wordmark" viewBox="12 12 692 170">
+      <g fill="none" stroke="url(#gold)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="24.5" y="25.5" width="141" height="67" rx="33.5"/>
+        <path d="M203.5 94V63A37.5 37.5 0 0 1 241 25.5H299A37.5 37.5 0 0 1 336.5 63V94"/>
+        <path d="M371.5 25.5C371.5 50 395 62 440.5 62C486 62 509.5 50 509.5 25.5M440.5 62V94"/>
+        <path d="M548.5 25.5L586.5 58.5L548.5 91.5M686.5 25.5L648.5 58.5L686.5 91.5"/>
+      </g>
+      <circle cx="617.5" cy="58.5" r="12" fill="url(#gold)"/>
+      <text x="24" y="176" font-family="Marcellus,Optima,serif" font-size="62" textLength="670" fill="url(#gold)">INTERIORS</text>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <a class="logo" href="index.html" aria-label="Onyx Interiors, home">
+    <img src="assets/onyx-mark.png" alt="" width="148" height="278">
+    <svg aria-hidden="true"><use href="#wordmark"/></svg>
+  </a>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html#collection">Collection</a>
+    <a href="gallery.html" aria-current="page">Gallery</a>
+    <a href="index.html#customize">Customize</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <a class="call" data-call data-phone href="tel:+923210704441">0321-0704441</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main id="main" class="gallery">
+  <div class="gallery-head">
+    <h1>Gallery</h1>
+    <p id="about" aria-live="polite"></p>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter the gallery by product"></div>
+  <div id="rows"></div>
+  <p class="note">Pictures show the styles we work in. Send us any one you like and we will plan it for your space.</p>
+</main>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <button class="x" id="close" aria-label="Close">✕</button>
+  <button class="arrow" id="prev" aria-label="Previous photo">‹</button>
+  <figure><img id="v-img" alt=""><figcaption><div><strong id="v-title"></strong><span id="v-cat"></span></div><a class="btn glass" id="v-ask" target="_blank" rel="noopener">Ask about this</a></figcaption></figure>
+  <button class="arrow" id="next" aria-label="Next photo">›</button>
+</dialog>
+
+<footer>
+  <div class="foot">
+    <div class="foot-brand">
+      <a class="logo" href="index.html" aria-label="Onyx Interiors, home">
+        <img src="assets/onyx-mark.png" alt="" width="148" height="278">
+        <svg aria-hidden="true"><use href="#wordmark"/></svg>
+      </a>
+      <p>Your space, our expertise</p>
+    </div>
+    <div class="foot-lists" id="foot-lists"></div>
+  </div>
+  <div class="foot-end">
+    <span>© <span id="year">2026</span> Onyx Interiors</span>
+    <span data-address>G1 Market, Johar Town, Lahore</span>
+    <a data-call data-phone href="tel:+923210704441">0321-0704441</a>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
