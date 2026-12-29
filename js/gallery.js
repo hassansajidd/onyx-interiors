@@ -51,6 +51,15 @@ const show = i => {
 $('rows').onclick = e => { const t = e.target.closest('.shot'); if (t) { show(+t.dataset.i); $('viewer').showModal(); } };
 $('prev').onclick = () => show(at - 1);
 $('next').onclick = () => show(at + 1);
+/* swipe between photos */
+let from = null;
+$('viewer').addEventListener('touchstart', e => { from = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
+$('viewer').addEventListener('touchend', e => {
+  if (!from) return;
+  const dx = e.changedTouches[0].clientX - from.clientX, dy = e.changedTouches[0].clientY - from.clientY;
+  from = null;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) show(at + (dx < 0 ? 1 : -1));
+});
 $('close').onclick = () => $('viewer').close();
 $('viewer').onclick = e => { if (e.target === $('viewer')) $('viewer').close(); };
 $('viewer').onkeydown = e => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); };
